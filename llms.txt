@@ -1,0 +1,42 @@
+# Tarkov Raid Overlay
+
+> Tarkov Raid Overlay is a free, open-source in-game overlay for Escape from Tarkov on Windows 10 and 11 that shows the quests for the map you loaded, scans your inventory on a hotkey to show loot prices and keeps a running raid haul, without reading game memory.
+
+Tarkov Raid Overlay is a separate, click-through window on top of the game (Borderless mode). When the game's log files say a raid has started, it shows the active quests for that map with their objectives and a raid timer. When the log says a quest is completed, it marks it done. When you open your inventory and press Ctrl Shift S, it takes a screenshot of that region, matches the item icons on your PC and shows the best price for each item (flea market after fees, or the trader that pays most) from the community API at tarkov.dev; the total is added to the raid haul. A companion window lists quests by map, items to bring and raid history.
+
+It does not show a live value of your backpack, your position, other players, AI or loot, and it does not fill objective counters by itself: those would need game memory or network traffic, which is cheating. Objectives are ticked with Alt 1–4.
+
+It never reads or writes game memory, injects code, hooks DirectX, reads network traffic, sends input to the game or changes game files. Escape from Tarkov uses BattlEye; the overlay is third-party software and no tool can promise anything on behalf of Battlestate Games.
+
+## Key facts
+
+- Price: free, no ads, no paid tier, no account, no telemetry
+- License: MIT (open source)
+- Platforms: Windows 10 (21H2+) / 11, 64-bit; the game in Borderless mode (exclusive fullscreen can't show overlays); Steam and BSG launcher; PvP and PvE prices
+- Data sources: the game's log files (map, raid start and end, quest started / completed / failed); tarkov.dev API (quests, prices, cached, prices refreshed every 10 minutes); a screenshot of one region on the scan hotkey, processed in memory, never saved or uploaded
+- Hotkeys: F8 show / hide, Ctrl Shift S scan, Alt 1–4 tick an objective (all can be changed)
+- Version: 1.0.0
+- Not affiliated with or endorsed by Battlestate Games. Escape from Tarkov is a trademark of Battlestate Games Limited. Not affiliated with tarkov.dev.
+
+## Features
+
+- Quests for the loaded map, up to four, with objectives and a raid timer
+- Quest completion read from the game log
+- Loot price scan on a hotkey with the best place to sell each item
+- Raid haul (sum of scans in the raid) and raid history with survival rate and CSV export
+- Quests by map with items to bring and the quests that unlock next
+- Layout editor, opacity, custom hotkeys, hide during the first 60 seconds
+
+## Common questions
+
+- Is there a Tarkov overlay that shows quests in raid? — Yes: Tarkov Raid Overlay shows the quests for the map you loaded, read from the game's log files.
+- How does the Tarkov loot price scan work? — Open the inventory and press Ctrl Shift S; the app matches item icons in a screenshot of that region and shows tarkov.dev prices.
+- Can it show my backpack value live? — No; that would need game memory. The raid haul counts what you scanned.
+- Can I get banned for using it? — No tool can promise anything on behalf of Battlestate Games. The overlay is a separate window that reads log files and takes a screenshot on a hotkey; it never touches the game process or memory.
+- Why doesn't it show in fullscreen? — Windows can't draw other windows over exclusive fullscreen; use Borderless.
+
+## Links
+
+- [README](https://github.com/Silverclihunt35/tarkov-raid-overlay#readme): full description, what it can't do, data sources, BattlEye section, FAQ
+- [Download](https://github.com/Silverclihunt35/tarkov-raid-overlay/releases/latest): latest installer and portable zip with SHA-256 checksums
+- [Changelog](https://github.com/Silverclihunt35/tarkov-raid-overlay/blob/main/CHANGELOG.md)
