@@ -1,0 +1,49 @@
+name: Bug report
+description: Something is not working in Tarkov Raid Overlay
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please search [existing issues](https://github.com/Silverclihunt35/tarkov-raid-overlay/issues) first.
+        Tip: *Settings → Copy diagnostics* fills most fields below. It contains no account or profile names.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Steps to reproduce, what you expected and what you got.
+      placeholder: "1. Started a raid on Interchange in Borderless  2. The overlay kept showing Customs quests  3. The log folder in Settings shows the right path"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options: [Overlay window / layout, Raid detection (game log), Quests panel, Loot scan / prices, Quests by map, Raid history, Hotkeys, Settings / data sources, Installer / updates, Other]
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options: [Windows 11, Windows 10]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Tarkov Raid Overlay version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: Game version and launcher
+      description: Shown in the bottom corner of the game's main menu.
+      placeholder: "1.0.x, Steam / BSG launcher, PvP / PvE"
+  - type: textarea
+    id: logs
+    attributes:
+      label: Diagnostics / log
+      render: shell
