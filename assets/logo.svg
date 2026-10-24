@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="t">
+  <title id="t">Tarkov Raid Overlay logo</title>
+  <rect width="256" height="256" rx="40" fill="#0b0d0b"/>
+  <path d="M84 52h120v120l-32 32H52V84z" fill="none" stroke="#8cff66" stroke-width="16" stroke-linejoin="miter"/>
+  <rect x="100" y="100" width="56" height="56" fill="#8cff66"/>
+</svg>
