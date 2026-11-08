@@ -1,0 +1,27 @@
+name: Feature request
+description: Suggest a feature or improvement for Tarkov Raid Overlay
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      placeholder: "I play at 3440×1440 and the scan region misses the right side of the stash…"
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: How should it work? If it depends on game data, say where the data comes from.
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Checks
+      options:
+        - label: I searched existing issues and Discussions
+          required: true
+        - label: The idea uses only the game log, tarkov.dev data or a hotkey scan of my own screen
+          required: true
+        - label: The idea does not need game memory, network traffic, other players' positions or input sent to the game
+          required: true

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ideas and votes
+    url: https://github.com/Silverclihunt35/tarkov-raid-overlay/discussions/categories/ideas
+    about: Suggest and upvote features.
+  - name: Security vulnerability
+    url: https://github.com/Silverclihunt35/tarkov-raid-overlay/security/advisories/new
+    about: Please report security issues privately.
