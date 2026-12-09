@@ -34,7 +34,6 @@ npm run tauri dev
 - **Log parsing**: add a sample log excerpt from the game version you tested (remove your profile name and IDs) to `tests/fixtures/logs/` and note the game version.
 - **Icon matching**: include before/after match rates on the test inventory screenshots in `tests/fixtures/scan/`; never upload screenshots that show other players' names.
 - **New widget**: it must show only information that comes from the log, from tarkov.dev or from a hotkey scan of the player's own screen.
-- **UI** changes follow `design/DESIGN.md`: Chakra Petch and Azeret Mono, one flat green accent `#8cff66`, cut-corner panels (`clip-path`), 1 px hairlines, no gradients, no emoji in the UI. Re-render the screenshots with `python design/render.py .`
 - No new network requests without discussion. Automatic requests are only the update check and the quest and price data from tarkov.dev.
 - Update `CHANGELOG.md` under **Unreleased**.
 
