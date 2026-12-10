@@ -5,6 +5,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+## 1.1.4 — 10 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Extract timers stay correct after a game update
+- Overlay keeps position on monitor changes
+
 ## [1.1.3] - 2026-12-09
 
 ### Added
