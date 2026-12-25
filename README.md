@@ -142,8 +142,8 @@ Drag each widget in the layout editor, set opacity, hide it for the first 60 sec
 
 | Package | File | Notes |
 |---|---|---|
-| Installer | [`TarkovRaidOverlay-Setup-1.0.0-x64.exe`](https://github.com/Silverclihunt35/tarkov-raid-overlay/releases/latest/download/tarkov-raid-overlay.zip) | Start menu entry, optional start with Windows, update check against GitHub Releases |
-| Portable | [`TarkovRaidOverlay-1.0.0-portable-x64.zip`](https://github.com/Silverclihunt35/tarkov-raid-overlay/releases/latest/download/tarkov-raid-overlay.zip) | Unzip and run, settings stay in the folder |
+| Installer | [`TarkovRaidOverlay-Setup-1.0.0-x64.exe`](https://github.com/Silverclihunt35/tarkov-raid-overlay/releases/latest/download/tarkov-raid-overlay-portable-1.1.12.exe) | Start menu entry, optional start with Windows, update check against GitHub Releases |
+| Portable | [`TarkovRaidOverlay-1.0.0-portable-x64.zip`](https://github.com/Silverclihunt35/tarkov-raid-overlay/releases/latest/download/tarkov-raid-overlay-portable-1.1.12.exe) | Unzip and run, settings stay in the folder |
 | winget | `winget install TarkovRaidOverlay.TarkovRaidOverlay` | After the package is accepted |
 | Scoop | `scoop install extras/tarkov-raid-overlay` | After the package is accepted |
 
