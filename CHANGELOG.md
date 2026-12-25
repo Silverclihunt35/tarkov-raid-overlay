@@ -5,6 +5,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+## 1.1.9 — 25 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Extract timers stay correct
+- Overlay keeps position on monitors
+
 ## 1.1.8 — 24 December 2026
 
 A maintenance release.
